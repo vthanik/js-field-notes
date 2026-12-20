@@ -108,6 +108,6 @@ The verdict: copy Part 1 once and turn it into our starter template, which is ex
 ## Things I could not confirm
 
 * The exact config each tutorial recommends. realpython.com sits behind a Cloudflare check that blocked this container, so everything here comes from what Bailey read out on air.
-* The refactoring tutorial's author. The audio sounds like "Lea Adonis", and the show notes don't name anyone.
+* The refactoring tutorial's author. The audio sounds like "Lea Adonis", and the show notes don't name anyone. Episode 315 names a Real Python author Leodanis Pozo Ramos, which is probably who this is.
 * Some names are spelled from audio: Francesco Bruzzesi (polars-stats), and the Pytml author, heard as "Azwath R" with the handle "nodeX-ar".
 * The Real Python episode number for Isabel Zimmerman. Bailey says "last week", which matches 321 (Positron) in the feed.
